@@ -89,7 +89,6 @@ def main():
         elif choice == "0":
             break
 
-
 if __name__ == "__main__":
     import matplotlib.pyplot as plt
     import seaborn as sns
