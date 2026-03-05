@@ -1,0 +1,9 @@
+2026-03-04 09:45:57 | Мониторинг запущен (интервал: 10 сек)
+2026-03-04 09:45:58 | CPU: 0.0% | RAM: 58.2 MiB (VMS: 265.4 MiB) | Disk R/W: 9.12/0.0 MiB/s | DB size: 0.21 MiB
+2026-03-04 09:46:08 | CPU: 0.0% | RAM: 58.5 MiB (VMS: 265.5 MiB) | Disk R/W: 9.18/0.16 MiB/s | DB size: 0.23 MiB
+2026-03-04 09:46:18 | CPU: 0.0% | RAM: 58.5 MiB (VMS: 265.5 MiB) | Disk R/W: 9.25/0.31 MiB/s | DB size: 0.26 MiB
+2026-03-04 09:46:28 | CPU: 8.3% | RAM: 58.5 MiB (VMS: 265.6 MiB) | Disk R/W: 9.31/0.46 MiB/s | DB size: 0.29 MiB
+2026-03-04 09:46:39 | CPU: 0.0% | RAM: 58.6 MiB (VMS: 265.6 MiB) | Disk R/W: 9.37/0.61 MiB/s | DB size: 0.31 MiB
+2026-03-04 23:58:54 | Мониторинг запущен (интервал: 10 сек)
+2026-03-04 23:58:54 | CPU: 0.0% | RAM: 61.3 MiB (VMS: 431.9 MiB) | Disk R/W: 13.92/0.0 MiB/s | DB size: 0.33 MiB
+2026-03-04 23:59:04 | CPU: 0.0% | RAM: 61.4 MiB (VMS: 431.9 MiB) | Disk R/W: 13.92/0.0 MiB/s | DB size: 0.33 MiB
